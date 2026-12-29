@@ -14,7 +14,8 @@ body {
     padding: 0;
     overflow: hidden;
     background-color: #080809;
-    background-image:
+    background-image: url('img.jpg');
+	background-size: cover;
         linear-gradient(
             90deg,
             #080809 0%,
@@ -33,7 +34,7 @@ body {
             rgba(26, 4, 10, 0.03) 12.8%,
             rgba(8, 8, 9, 0) 15%
         );
-    background-position: center top;
+    background-position: center;
     background-repeat: no-repeat;
     transform: translateZ(0);
     color: white;
