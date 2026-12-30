@@ -1,7 +1,6 @@
 CACHE MANIFEST 
 
 CACHE:
-img.jpg
 GoldHEN.svg
 style.css
 goldhen_2.4b19.3.bin
@@ -15,6 +14,7 @@ wobkot\userland.js
 wobkot\worker.js
 wobkot\ps4\afterglow.js
 wobkot\ps4\impl.js
+wallpaper.png
 
 NETWORK:
 *
